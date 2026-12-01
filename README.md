@@ -15,11 +15,17 @@ The game features a robot/player character that auto-walks through levels, and y
 
 The title plays on the Latin phrase _deus ex machina_—literally "god from the machine"—referencing both the player's omniscient role in manipulating the game world and the industrial/robotic theme.
 
-Play the game on:
+Play in your browser:
 
 - [Wavedash](https://wavedash.com/games/deus-ex-machina)
 - [itch.io](https://remarkablegames.itch.io/deus-ex-machina)
 - [remarkablegames](https://remarkablegames.org/deus-ex-machina/)
+
+Or download for desktop:
+
+- [Windows](https://github.com/remarkablegames/deus-ex-machina/releases/latest/download/windows.zip)
+- [macOS](https://github.com/remarkablegames/deus-ex-machina/releases/latest/download/macos.zip)
+- [Linux](https://github.com/remarkablegames/deus-ex-machina/releases/latest/download/linux.zip)
 
 Read the [blog post](https://remarkablegames.org/posts/deus-ex-machina/) or watch the [YouTube Short](https://youtube.com/shorts/SY6klRdZlLQ).
 
