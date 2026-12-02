@@ -31,7 +31,7 @@ new Game({
     },
   },
 
-  disableContextMenu: import.meta.env.PROD,
+  disableContextMenu: true,
   input: {
     touch: {
       capture: true,
