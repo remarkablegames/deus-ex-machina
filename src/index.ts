@@ -2,9 +2,6 @@ import { Game, Scale } from 'phaser';
 
 import * as scenes from './scenes';
 
-/**
- * @see https://rexrainbow.github.io/phaser3-rex-notes/docs/site/game/
- */
 new Game({
   width: 1280,
   height: 720,
@@ -19,13 +16,7 @@ new Game({
 
   callbacks: {
     postBoot: () => {
-      try {
-        screen.orientation.lock('landscape').catch(() => {
-          // ignore unsupported browsers
-        });
-      } catch {
-        // ignore missing screen.orientation API
-      }
+      void screen.orientation.lock('landscape');
     },
   },
 
@@ -40,7 +31,7 @@ new Game({
     },
   },
 
-  disableContextMenu: true,
+  disableContextMenu: import.meta.env.PROD,
   input: {
     touch: {
       capture: true,
