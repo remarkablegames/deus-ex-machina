@@ -178,8 +178,8 @@ export class TileMarker extends Phaser.GameObjects.Sprite {
     this.wasLeftButtonDown = activePointer.leftButtonDown();
   }
 
-  setUIBlockers(objects: Phaser.GameObjects.GameObject[]): void {
-    this.uiBlockers = objects;
+  setUIBlockers(gameObjects: Phaser.GameObjects.GameObject[]): void {
+    this.uiBlockers = gameObjects;
   }
 
   setEditMode(mode: EditMode): void {
@@ -254,12 +254,12 @@ export class TileMarker extends Phaser.GameObjects.Sprite {
     const { x, y } = pointer;
     const camera = this.scene.cameras.main;
 
-    for (const obj of this.uiBlockers) {
-      const go = obj as Phaser.GameObjects.Text;
-      if (typeof go.getBounds !== 'function') {
+    for (const uiBlocker of this.uiBlockers) {
+      const gameObject = uiBlocker as unknown as Phaser.GameObjects.Text;
+      if (typeof gameObject.getBounds !== 'function') {
         continue;
       }
-      const bounds = go.getBounds();
+      const bounds = gameObject.getBounds();
       const screenX = (bounds.x - camera.scrollX) * camera.zoom + camera.x;
       const screenY = (bounds.y - camera.scrollY) * camera.zoom + camera.y;
       const screenW = bounds.width * camera.zoom;
