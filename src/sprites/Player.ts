@@ -43,6 +43,7 @@ export class Player extends Phaser.Physics.Arcade.Sprite {
     this.enablePhysics();
 
     // Create run sound
+    // eslint-disable-next-line @typescript-eslint/no-unsafe-class-instance-assignment
     this.runSound = this.scene.sound.add(KEY.SOUND.RUN, {
       loop: true,
       rate: 2.5,

@@ -47,13 +47,13 @@ export function Button({
       ref={ref}
       input={{ cursor: 'pointer' }}
       onPointerOver={(_pointer, gameObject) => {
-        const text = gameObject as Phaser.GameObjects.Text;
+        const text = gameObject as unknown as Phaser.GameObjects.Text;
         text.setBackgroundColor(BACKGROUND_COLOR_HOVER);
         text.setScale(1.02);
         scene.sound.play(KEY.SOUND.HOVER);
       }}
       onPointerOut={(_pointer, gameObject) => {
-        const text = gameObject as Phaser.GameObjects.Text;
+        const text = gameObject as unknown as Phaser.GameObjects.Text;
         text.setBackgroundColor(BACKGROUND_COLOR);
         text.setScale(1);
       }}
